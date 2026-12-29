@@ -5,6 +5,7 @@ Formulas for the [WeaveFoundry](https://github.com/weavefoundry) projects.
 ```sh
 brew install weavefoundry/tap/weavec
 brew install weavefoundry/tap/weaveffi
+brew install weavefoundry/tap/weavejig
 ```
 
 | Formula | Project |
